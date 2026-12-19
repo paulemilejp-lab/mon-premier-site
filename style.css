@@ -155,3 +155,156 @@ footer {
     margin: 20px auto;
     border: 5px solid #2563eb;
 }
+
+/* BOUTON VERS LA PAGE DECOUVERTE */
+
+.bouton-decouverte {
+    display: inline-block;
+    margin: 15px 0;
+    padding: 14px 24px;
+    background: #2457e6;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton-decouverte:hover {
+    background: #1539a5;
+    transform: translateY(-3px);
+}
+
+/* PAGE DECOUVERTE */
+
+.page-decouverte {
+    background: #0b1120;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.decouverte-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo-decouverte {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.retour-accueil {
+    color: #aab9dc;
+    text-decoration: none;
+}
+
+.hero-decouverte {
+    padding: 90px 10% 110px;
+    background: linear-gradient(135deg, #0b1120, #172b55);
+}
+
+.surtitre {
+    color: #75a3ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-decouverte h1 {
+    font-size: clamp(55px, 9vw, 100px);
+    line-height: 1.05;
+    margin: 25px 0;
+}
+
+.hero-decouverte h1 span {
+    color: #6195ff;
+}
+
+.description-decouverte {
+    max-width: 500px;
+    color: #b7c5df;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.bouton-explorer {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 25px;
+    background: #3975f6;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.bouton-explorer:hover {
+    background: #6195ff;
+    transform: translateY(-3px);
+}
+
+.univers-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.univers-section h2 {
+    font-size: 36px;
+}
+
+.univers-intro {
+    color: #aab9dc;
+    margin-bottom: 45px;
+}
+
+.cartes-univers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.carte-univers {
+    padding: 30px;
+    background: #17233c;
+    border: 1px solid #293b60;
+    border-radius: 18px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.carte-univers:hover {
+    transform: translateY(-8px);
+    border-color: #6195ff;
+}
+
+.icone-univers {
+    font-size: 35px;
+}
+
+.carte-univers h3 {
+    color: #75a3ff;
+}
+
+.carte-univers p {
+    color: #b7c5df;
+    line-height: 1.7;
+}
+
+.decouverte-footer {
+    padding: 30px;
+    text-align: center;
+    background: #070c17;
+    color: #aab9dc;
+}
+
+.decouverte-footer a {
+    color: #75a3ff;
+    text-decoration: none;
+}
+
